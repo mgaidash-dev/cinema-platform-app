@@ -210,3 +210,58 @@ export const movies = [
     showtimes: [],
   },
 ];
+
+
+
+/*
+<article className="group flex flex-col justify-between rounded-2xl bg-zinc-900 border border-zinc-800 p-6 transition-all duration-200 hover:border-zinc-700 hover:shadow-xl hover:shadow-black/40">
+      <div>
+
+        <div className="flex items-center justify-between text-xs font-semibold uppercase tracking-wider">
+          <span className="rounded-md bg-amber-400/15 text-amber-400 border border-amber-400/30 px-2.5 py-0.5">
+            {movie.rating}
+          </span>
+          <span className="text-zinc-400">{movie.format}</span>
+        </div>
+
+   
+        <h3 className="mt-4 text-xl font-bold tracking-tight text-white group-hover:text-amber-400 transition-colors">
+          {movie.title}
+        </h3>
+
+        <p className="mt-1.5 text-sm text-zinc-400">
+          {movie.genre} • {movie.duration} Min
+        </p>
+      </div>
+
+     
+      <div className="mt-6 pt-4 border-t border-zinc-800/80">
+        {movie.showtimes.length > 0 ? (
+          <div>
+            <span className="block text-xs font-medium uppercase tracking-wider text-zinc-500 mb-2.5">
+              Heute im Kino
+            </span>
+            <div className="flex flex-wrap gap-2">
+              {movie.showtimes.map((time) => (
+                <button
+                  key={time}
+                  type="button"
+                  className="rounded-lg bg-amber-400 px-3.5 py-1.5 text-sm font-semibold text-zinc-950 transition-colors hover:bg-amber-300 active:scale-95 cursor-pointer"
+                >
+                  {time}
+                </button>
+              ))}
+            </div>
+          </div>
+        ) : (
+          <div className="flex items-center justify-between">
+            <span className="inline-flex items-center rounded-lg bg-zinc-800 px-3 py-1.5 text-xs font-semibold uppercase tracking-wider text-zinc-300">
+              Coming Soon
+            </span>
+            <span className="text-xs text-zinc-500">Demnächst verfügbar</span>
+          </div>
+        )}
+      </div>
+    </article>
+
+    */
