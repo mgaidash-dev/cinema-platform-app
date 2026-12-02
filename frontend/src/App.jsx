@@ -1,16 +1,13 @@
-import { useState } from "react";
 import Header from "./components/Header";
 import MovieCard from "./components/MovieCard";
 import { movies } from "./data/movies";
 import MovieFilters from "./components/movieFilters";
 
-function App() {
-  const [activeFilter, setActiveFilter] = useState("now-showing");
+import { useMovieFilters } from "./hooks/useMovieFilters";
 
-  const filteredMovies = movies.filter((movie) => {
-    if (activeFilter === "all") return true;
-    return movie.status === activeFilter;
-  });
+
+function App() {
+  const {activeFilter, setActiveFilter, filteredMovies} = useMovieFilters(movies);
 
   return (
     <div className="min-h-screen bg-zinc-950 text-white ">

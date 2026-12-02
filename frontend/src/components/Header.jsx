@@ -6,8 +6,7 @@ function Header({ selectedCinema = 'Vienna' }) {
         <a href="#" className="text-white">Cinema Platform</a>
 
         <nav className="flex gap-6 text-sm">
-          <a href="#now-showing" className="text-zinc-300 hover:text-white">Now Showing</a>
-          <a href="#coming-soon" className="text-zinc-300 hover:text-white">Coming Soon</a>
+          <a href="#movies" className="text-zinc-300 hover:text-white transition-colors">Movies</a>
           <a href="#cinemas" className="text-zink-300 hover:text-white">Cinemas</a>
         </nav>
 
