@@ -1,4 +1,4 @@
-function MovieCard({ movie }) {
+function MovieCard({ movie,  onSelectShowtime}) {
   return (
     <article className="group flex flex-col justify-between rounded-md bg-zink-900 border border-zink-800 p-3"> 
       <div className="flex items-center justify-between text-xs font-semibold uppercase tracking-wider">
@@ -25,6 +25,7 @@ function MovieCard({ movie }) {
                 <button
                   key={time}
                   type="button"
+                  onClick={() => onSelectShowtime(movie, time)}
                   className="rounded-lg bg-amber-400 px-3.5 py-1.5 text-sm font-semibold text-zinc-950 transition-colors hover:bg-amber-300 active:scale-95 cursor-pointer"
                 >
                   {time}
